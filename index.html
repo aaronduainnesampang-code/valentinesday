@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Valentine Surprise</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Floating hearts -->
+<div class="hearts" id="hearts"></div>
+
+<!-- PAGE 1 -->
+<div class="container" id="page1">
+
+    <!-- Add your image here -->
+    <img src="valentine.jpg" alt="Valentine Image" class="valentine-img">
+
+    <h1 class="title">♡ A Little Valentine Surprise ♡</h1>
+    <p class="subtitle">Before we continue...</p>
+
+    <input type="text" id="nameInput" placeholder="Enter your first name">
+    <p class="error" id="errorMsg"></p>
+
+    <button id="openBtn">Open 💌</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="container hidden" id="page2">
+    <video autoplay loop muted class="cute-video">
+        <source src="cutecat.mp4" type="video/mp4">
+    </video>
+
+    <div id="valentineMessage" class="message"></div>
+
+    <div class="signature" id="signature">
+        Forever loved, your dearest friend — Aaron ♡ ♡ ♡
+    </div>
+
+    <audio id="bgMusic" loop>
+        <source src="loverr.mp4" type="audio/mp4">
+    </audio>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
